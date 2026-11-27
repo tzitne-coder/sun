@@ -5,11 +5,13 @@ const express = require('express');
 const cors = require('cors');
 
 // ==================== CẤU HÌNH ====================
-const TOKEN = "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJnZW5kZXIiOjAsImNhblZpZXdTdGF0IjpmYWxzZSwiZGlzcGxheU5hbWUiOiJjY3Y4Xzk4bSIsImJvdCI6MCwiaXNNZXJjaGFudCI6ZmFsc2UsInZlcmlmaWVkQmFua0FjY291bnQiOmZhbHNlLCJwbGF5RXZlbnRMb2JieSI6ZmFsc2UsImN1c3RvbWVySWQiOjM5MTUzMzg0NiwiYWZmSWQiOiJvcmdhbmljX3N1bi53aW4iLCJiYW5uZWQiOmZhbHNlLCJicmFuZCI6InN1bi53aW4iLCJlbWFpbCI6IiIsInRpbWVzdGFtcCI6MTc5NTc5OTk4NTU4MiwibG9ja0dhbWVzIjpbXSwiYW1vdW50IjowLCJsb2NrQ2hhdCI6ZmFsc2UsInBob25lVmVyaWZpZWQiOmZhbHNlLCJpcEFkZHJlc3MiOiIyNDAyOjgwMDo2MTEzOjQyOWM6MzQxNTo1NmY6YzhiNDo1ZjJmIiwibXV0ZSI6ZmFsc2UsImF2YXRhciI6Imh0dHBzOi8vaW1hZ2VzLnN3aW5zaG9wLm5ldC9pbWFnZXMvYXZhdGFyL2F2YXRhcl8wMy5wbmciLCJwbGF0Zm9ybUlkIjo1LCJ1c2VySWQiOiIxYmQ3MWRhNi04ZmQyLTQzNWEtOTllZi0yZGQyM2FhOTQ0NWUiLCJlbWFpbFZlcmlmaWVkIjpudWxsLCJyZWdUaW1lIjoxNzk1Nzk2ODQyMTQ1LCJwaG9uZSI6IiIsImRlcG9zaXQiOnRydWUsInVzZXJuYW1lIjoiU0NfdHVhbjA4MDIifQ.lksV_zg2itpLKcTNWvV3uc_YmRVg04GbMfwnOYDb7mA";
+const TOKEN = "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJnZW5kZXIiOjAsImNhblZpZXdTdGF0IjpmYWxzZSwiZGlzcGxheU5hbWUiOiJjY3Y4Xzk4bSIsImJvdCI6MCwiaXNNZXJjaGFudCI6ZmFsc2UsInZlcmlmaWVkQmFua0FjY291bnQiOmZhbHNlLCJwbGF5RXZlbnRMb2JieSI6ZmFsc2UsImN1c3RvbWVySWQiOjM5MTUzMzg0NiwiYWZmSWQiOiJvcmdhbmljX3N1bi53aW4iLCJiYW5uZWQiOmZhbHNlLCJicmFuZCI6InN1bi53aW4iLCJlbWFpbCI6IiIsInRpbWVzdGFtcCI6MTc5NTgwMzkxMzU0NCwibG9ja0dhbWVzIjpbXSwiYW1vdW50IjowLCJsb2NrQ2hhdCI6ZmFsc2UsInBob25lVmVyaWZpZWQiOmZhbHNlLCJpcEFkZHJlc3MiOiIyNDAyOjgwMDo2MTEzOjQyOWM6MzQxNTo1NmY6YzhiNDo1ZjJmIiwibXV0ZSI6ZmFsc2UsImF2YXRhciI6Imh0dHBzOi8vaW1hZ2VzLnN3aW5zaG9wLm5ldC9pbWFnZXMvYXZhdGFyL2F2YXRhcl8wMy5wbmciLCJwbGF0Zm9ybUlkIjo1LCJ1c2VySWQiOiIxYmQ3MWRhNi04ZmQyLTQzNWEtOTllZi0yZGQyM2FhOTQ0NWUiLCJlbWFpbFZlcmlmaWVkIjpudWxsLCJyZWdUaW1lIjoxNzk1Nzk2ODQyMTQ1LCJwaG9uZSI6IiIsImRlcG9zaXQiOnRydWUsInVzZXJuYW1lIjoiU0NfdHVhbjA4MDIifQ.E51dTc-ddgV2cml5iRiufRFLlYUZhs_wr-0APGILZKs";
 const WS_URL = `wss://websocket.azhkthg1.net/wsbinary?token=${TOKEN}`;
 const WS_HEADERS = {
-    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15",
-    "Origin": "https://web.sunwin.lotto"
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+    "Origin": "https://web.sunwin.lotto",
+    "Accept-Language": "vi-VN,vi;q=0.9",
+    "Cookie": "_vid_t=RUs4+mX/tEiCrQYYH2e5NaZcD77r7du/6gRmM9rOxM+7xQQdo1r1LSMNItDK5byYF5BZhQIWIUiiDPoylxBS+JyVaiq6iU+pcO1GOXc="
 };
 
 const DATA_FILE = "history_ngtuan.json";
